@@ -2,6 +2,10 @@
 
 All notable changes to Storm Veil Tune Deck. Newest first.
 
+## 0.9.9 (2026-12-10)
+
+Safe Eject is available before syncing on USB players. Tune Deck waits for Windows to confirm removal. This release also includes album-level Fix tags.
+
 ## 0.9.8 (2026-10-26)
 
 When an Audible download fails, Tune Deck now shows Libation's actual reason instead of guessing you need to sign in.
@@ -154,6 +158,7 @@ Choose several Sets per player: click a Set on the Device page, the Sets page or
 ## 0.1.0 (2026-09-14)
 
 - First release: Sets, sync to the Surfans F22, audiobooks, backups, format conversion and self-updating installer.
+
 
 
 
