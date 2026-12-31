@@ -2,6 +2,10 @@
 
 All notable changes to Storm Veil Tune Deck. Newest first.
 
+## 0.9.12 (2026-12-31)
+
+Fix Safely Eject for USB players with internal storage and SD cards. Avoid duplicate Windows Portable Device mass-storage sessions, wait for active reads and operations, request safe removal of the entire verified USB device, and honor Windows removal vetoes.
+
 ## 0.9.11 (2026-12-31)
 
 - USB MP3 players with internal storage and a removable SD card now show both as storage locations of one player when Windows confirms a common USB parent.
@@ -168,6 +172,7 @@ Choose several Sets per player: click a Set on the Device page, the Sets page or
 ## 0.1.0 (2026-09-14)
 
 - First release: Sets, sync to the Surfans F22, audiobooks, backups, format conversion and self-updating installer.
+
 
 
 
