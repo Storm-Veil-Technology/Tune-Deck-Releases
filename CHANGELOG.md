@@ -2,6 +2,12 @@
 
 All notable changes to Storm Veil Tune Deck. Newest first.
 
+## 0.9.11 (2026-12-31)
+
+- USB MP3 players with internal storage and a removable SD card now show both as storage locations of one player when Windows confirms a common USB parent.
+- Storage choices show drive letters and capacities. Choosing a location is explicit; detection does not copy, move, or delete files.
+- For players with multiple connected USB storages, use Windows Safely Remove Hardware to eject the whole device.
+
 ## 0.9.10 (2026-12-21)
 
 Fixes repeated Audible IDs in Libation exports so library import and monitoring no longer crash. Detects Libation again when an update moves its executable, supports the Classic install folder, and shows actionable errors if it cannot start. No existing library files are deleted.
@@ -162,6 +168,7 @@ Choose several Sets per player: click a Set on the Device page, the Sets page or
 ## 0.1.0 (2026-09-14)
 
 - First release: Sets, sync to the Surfans F22, audiobooks, backups, format conversion and self-updating installer.
+
 
 
 
